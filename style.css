@@ -1,0 +1,217 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffafc;
+    color: #333;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: pink;
+    padding: 18px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-kiri {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-kanan {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-kanan a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-kanan a:hover {
+    color: #ff4d88;
+}
+
+/* Home */
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    min-height: 90vh;
+}
+
+.home-kiri {
+    width: 50%;
+}
+
+.home-kiri h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #ff4d88;
+}
+
+.home-kiri p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: pink;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ff4d88;
+}
+
+.home-kanan {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.home-kanan img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid pink;
+}
+
+/* About */
+.about {
+    padding: 80px 60px;
+    text-align: center;
+    background-color: #ffeef4;
+}
+
+.about h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #ff4d88;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Project */
+.project {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.project h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #ff4d88;
+}
+
+.project p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Contact */
+.contact {
+    padding: 80px 60px;
+    text-align: center;
+    background-color: #ffeef4;
+}
+
+.contact h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #ff4d88;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.contact-link {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact-link a {
+    text-decoration: none;
+    background-color: pink;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.contact-link a:hover {
+    background-color: #ff4d88;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: pink;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    nav {
+        padding: 15px 20px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .home-kiri,
+    .home-kanan {
+        width: 100%;
+    }
+
+    .home-kiri h1 {
+        font-size: 36px;
+    }
+
+    .home-kanan img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .contact-link {
+        flex-direction: column;
+        align-items: center;
+    }
+}
